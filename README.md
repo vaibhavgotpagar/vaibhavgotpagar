@@ -28,22 +28,31 @@ I'm an MCA student passionate about programming, software development, and emerg
 - Secure user registration and login.
 - Add, update, delete and search expenses.
 - Password hashing using PBKDF2.
+- - 🛠️ Technologies: Python, CSV, File Handling
 
 🔗 [View Project](https://github.com/vaibhavgotpagar/Daily-Expense-Tracker)
 
 ### 2. Rentigo – Vehicle Rental Platform
+
 - Mediator-based vehicle rental management system.
 - Connects vehicle owners and renters.
-- Includes user verification and vehicle approval.
+- 🚗 Owners can list vehicles for rent.
+- 🔍 Renters can search vehicles by location.
+- 🛡️ Admin manages approvals, verification and complaints.
+- 🚧 Status: Project under development.
 
-### 3. Pizza Bro Website
-- Website project for a pizza business.
-- Focused on branding and online presence.
+### 3. Pizza Bro – Business Website
 
+- Website for a pure vegetarian pizza business.
+- Designed to build an online brand presence.
+- Showcases pizza business information and customer enquiries.
+- 🌐 Website: [Visit Pizza Bro](https://vaibhavgotpagar.github.io/)
+  
 ### 4. Health Insurance Management System
-- Application developed using C# and .NET.
-- Manages health insurance-related information.
 
+- Project focused on managing health insurance information.
+- 🚧 Status: Project details to be updated.
+  
 ## 🎯 Current Goals
 
 - Improve programming and problem-solving skills.
