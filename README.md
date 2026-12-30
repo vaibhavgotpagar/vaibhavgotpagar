@@ -56,7 +56,7 @@ A web-based application for managing personal expenses.
 
 **Technologies:** Python, Flask, SQLite, HTML, CSS, JavaScript
 
-🔗 [View Project on GitHub](https://github.com/vaibhgotpagar/Daily-Expense-Tracker)
+🔗https://github.com/vaibhavgotpagar/Daily-Expense-Tracker
 
 🌐 [Live Demo](https://daily-expense-tracker-k1h5.onrender.com)
 
