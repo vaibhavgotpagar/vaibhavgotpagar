@@ -128,12 +128,10 @@ A software project focused on managing health insurance information and related 
 
 ## 💻 Most Used Languages
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavgotpagar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavgotpagar\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavgotpagar&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile!\</b>
-&#x20; \<br />
-&#x20; ⭐ Keep Learning | Keep Building | Keep Growing
-\</p>
+## 🙌 Thanks for Visiting My Profile!
+
+⭐ Keep Learning | Keep Building | Keep Growing
