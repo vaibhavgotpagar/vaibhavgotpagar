@@ -124,7 +124,7 @@ A software project focused on managing health insurance information and related 
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=vaibhavgotpagar&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=vaibhavgotpagar\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" /> \</p> 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavgotpagar&show_icons=true&theme=tokyonight&hide_border=true)
 
 ## 💻 Most Used Languages
 
