@@ -125,11 +125,9 @@ A software project focused on managing health insurance information and related 
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavgotpagar&show_icons=true&theme=tokyonight&hide_border=true)
-
 ## 💻 Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavgotpagar&layout=compact&theme=tokyonight&hide_border=true)
-
 ---
 
 ## 🙌 Thanks for Visiting My Profile!
